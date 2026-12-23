@@ -1,6 +1,6 @@
 import { useApi } from "@/hooks/useApi";
 import { modpackSchema } from "@/types/modpack";
-import { userSchema } from "@/types/user";
+import { publicUserSchema, userSchema } from "@/types/user";
 import { curseForgeModSchema } from "@/types/curseforge/curseforgeMod";
 import { suggestionSchema } from "@/types/suggestion";
 import type { SortMethod } from "@/types/curseforge/curseForgeSortMethod";
@@ -127,7 +127,7 @@ export async function getUserById(userId: number) {
             return null;
         }
         
-        return userSchema.parse(response.data);
+        return publicUserSchema.parse(response.data);
     } catch (error) {
         const err = error as unknown as AxiosError
         console.error(err.message);

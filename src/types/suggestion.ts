@@ -1,12 +1,12 @@
 import z from "zod";
-import { userSchema } from "./user";
+import { publicUserSchema } from "./user";
 import { modpackSchema } from "./modpack";
 import { modificationSchema } from "./modification";
 import { ModLoader, SuggestionState } from "./enums";
 
 export const suggestionSchema = z.object({
     id: z.number(),
-    user: userSchema.nullable(),
+    user: publicUserSchema.nullable(),
     modpack: modpackSchema,
     
     userId: z.number(),

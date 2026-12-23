@@ -135,7 +135,7 @@ function VerifyEmailCard({ email }: { email: string }) {
 
   return (
     <Card>
-      <CardHeader>
+      <CardHeader className='flex items-center justify-center'>
         <MailSearch className="size-10" />
         <CardTitle>Verify your email!</CardTitle>
         <CardDescription>

@@ -27,9 +27,9 @@ export default function LoginPrompt({curUser, text} : {curUser: User | null, tex
 
     if(!curUser.emailVerified) {
         return (
-            <div className="flex flex-col">
+            <div className="flex flex-col items-center justify-center">
                 <h3 className="text-sm text-center font-bold mt-4 max-w-3/4">
-                    In order to create suggestions or edit this modpack, you must verify your email. 
+                    In order to create and edit suggestions and modpacks, you must verify your email. 
                     <br /> 
                     <Link to="/profile/verify-email">
                         <Button variant={"default"}>

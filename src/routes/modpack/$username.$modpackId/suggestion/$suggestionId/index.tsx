@@ -77,7 +77,7 @@ export const Route = createFileRoute('/modpack/$username/$modpackId/suggestion/$
         const suggestionId = parseInt(params.suggestionId);
         const suggestion = await queryClient.ensureQueryData(appQueries.suggestion(modpackId, suggestionId));
         const modpack = await queryClient.ensureQueryData(appQueries.modpack(modpackId));
-        
+
         if(!suggestion || !modpack) {
             throw redirect({to: "/"});
         }

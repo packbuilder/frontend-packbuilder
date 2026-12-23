@@ -1,11 +1,11 @@
 import z from "zod";
 import { versionSchema } from "./version";
-import { userSchema } from "./user";
+import { publicUserSchema } from "./user";
 import { Game, ImageType } from "./enums";
 
 export const modpackSchema = z.object({
     id: z.number(),
-    user: userSchema,
+    user: publicUserSchema,
     
     name: z.string(),
     slug: z.string(),
